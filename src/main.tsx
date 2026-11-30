@@ -5,8 +5,9 @@ import About from "./components/About.tsx";
 import CustomerTestimonials from "./components/CustomerTestimonials.tsx";
 import Shop from "./components/Shop.tsx";
 import { StrictMode } from "react";
-import Layout from "./Layout.tsx";
 import Home from "./components/Home.tsx";
+import Layout from "./layout.tsx";
+import AccountCallback from "./components/AccountCallback.tsx";
 
 const router = createBrowserRouter([
   {
@@ -17,6 +18,8 @@ const router = createBrowserRouter([
       { path: "about", element: <About /> },
       { path: "customer-testimonials", element: <CustomerTestimonials /> },
       { path: "shop", element: <Shop /> },
+      // Must match CALLBACK_PATH in src/lib/customerAccount.ts.
+      { path: "account/callback", element: <AccountCallback /> },
     ],
   },
 ])
